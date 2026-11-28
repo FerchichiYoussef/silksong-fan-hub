@@ -1,0 +1,20 @@
+{
+  "name": "silksong-fan-hub-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only REST API for the unofficial Silksong fan hub. Content lives in local JSON files.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

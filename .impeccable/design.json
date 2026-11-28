@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T14:18:09.158Z",
+  "title": "Design System: The Pharloom Archive",
+  "extensions": {
+    "colorMeta": {
+      "soot-ink": {
+        "role": "neutral",
+        "displayName": "Soot Ink",
+        "canonical": "#0c0908",
+        "tonalRamp": [
+          "#0c0908",
+          "#0c0908",
+          "#0c0908",
+          "#0c0908",
+          "#0c0908",
+          "#53504e",
+          "#8f8b88",
+          "#cac7c2"
+        ]
+      },
+      "soot-ink-1": {
+        "role": "neutral",
+        "displayName": "Soot Ink 1",
+        "canonical": "#141010",
+        "tonalRamp": [
+          "#0e0b0a",
+          "#100c0c",
+          "#110e0d",
+          "#130f0f",
+          "#141010",
+          "#595553",
+          "#938f8b",
+          "#ccc8c3"
+        ]
+      },
+      "soot-ink-2": {
+        "role": "neutral",
+        "displayName": "Soot Ink 2",
+        "canonical": "#1c1615",
+        "tonalRamp": [
+          "#100c0b",
+          "#130f0e",
+          "#161110",
+          "#1a1413",
+          "#1c1615",
+          "#5f5957",
+          "#96918d",
+          "#cec9c4"
+        ]
+      },
+      "soot-ink-3": {
+        "role": "neutral",
+        "displayName": "Soot Ink 3",
+        "canonical": "#272019",
+        "tonalRamp": [
+          "#130f0c",
+          "#181310",
+          "#1e1813",
+          "#231d16",
+          "#272019",
+          "#66605a",
+          "#9b968f",
+          "#d0cbc5"
+        ]
+      },
+      "soot-ink-4": {
+        "role": "neutral",
+        "displayName": "Soot Ink 4",
+        "canonical": "#3a2f27",
+        "tonalRamp": [
+          "#181310",
+          "#211a16",
+          "#2a221c",
+          "#332922",
+          "#3a2f27",
+          "#746b63",
+          "#a49c96",
+          "#d4cec8"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone",
+        "canonical": "#ece4d6",
+        "tonalRamp": [
+          "#44403c",
+          "#716c65",
+          "#9e978e",
+          "#cac3b7",
+          "#ece4d6",
+          "#f0e9de",
+          "#f4eee4",
+          "#f7f2eb"
+        ]
+      },
+      "bone-2": {
+        "role": "neutral",
+        "displayName": "Bone 2",
+        "canonical": "#c2b6a4",
+        "tonalRamp": [
+          "#3a342f",
+          "#5e574e",
+          "#82796d",
+          "#a79c8d",
+          "#c2b6a4",
+          "#d3c9bb",
+          "#e1d9ce",
+          "#efe9e1"
+        ]
+      },
+      "bone-3": {
+        "role": "neutral",
+        "displayName": "Bone 3",
+        "canonical": "#978b7b",
+        "tonalRamp": [
+          "#2f2a25",
+          "#4b443c",
+          "#665e53",
+          "#82786a",
+          "#978b7b",
+          "#b5ab9e",
+          "#cdc6bb",
+          "#e6e1d9"
+        ]
+      },
+      "crimson-silk": {
+        "role": "primary",
+        "displayName": "Crimson Silk",
+        "canonical": "#c21a36",
+        "tonalRamp": [
+          "#3a0d14",
+          "#5e111d",
+          "#821426",
+          "#a7172f",
+          "#c21a36",
+          "#d35c6e",
+          "#e1939c",
+          "#efcacb"
+        ]
+      },
+      "crimson-hi": {
+        "role": "primary",
+        "displayName": "Crimson Highlight",
+        "canonical": "#e5455c",
+        "tonalRamp": [
+          "#42181d",
+          "#6e242e",
+          "#99303f",
+          "#c43c4f",
+          "#e5455c",
+          "#eb7a88",
+          "#f1a6ad",
+          "#f6d3d2"
+        ]
+      },
+      "crimson-deep": {
+        "role": "primary",
+        "displayName": "Crimson Deep",
+        "canonical": "#5c0b19",
+        "tonalRamp": [
+          "#200a0c",
+          "#300a10",
+          "#400a13",
+          "#500b16",
+          "#5c0b19",
+          "#8b525a",
+          "#b38c8f",
+          "#dac7c5"
+        ]
+      },
+      "crimson-wash": {
+        "role": "primary",
+        "displayName": "Crimson Wash",
+        "canonical": "rgba(194, 26, 54, 0.14)",
+        "tonalRamp": [
+          "#3a0d14",
+          "#5e111d",
+          "#821426",
+          "#a7172f",
+          "#c21a36",
+          "#d35c6e",
+          "#e1939c",
+          "#efcacb"
+        ]
+      },
+      "bell-gold": {
+        "role": "secondary",
+        "displayName": "Bell Gold",
+        "canonical": "#b89660",
+        "tonalRamp": [
+          "#372c1e",
+          "#594830",
+          "#7c6541",
+          "#9e8153",
+          "#b89660",
+          "#ccb38b",
+          "#dccbaf",
+          "#ede3d3"
+        ]
+      },
+      "bell-gold-hi": {
+        "role": "secondary",
+        "displayName": "Bell Gold Highlight",
+        "canonical": "#dcbd84",
+        "tonalRamp": [
+          "#403627",
+          "#6a5a40",
+          "#937e59",
+          "#bda271",
+          "#dcbd84",
+          "#e5cea4",
+          "#eddcbf",
+          "#f4ebda"
+        ]
+      },
+      "gold-line": {
+        "role": "secondary",
+        "displayName": "Gold Line",
+        "canonical": "rgba(184, 150, 96, 0.28)",
+        "tonalRamp": [
+          "#372c1e",
+          "#594830",
+          "#7c6541",
+          "#9e8153",
+          "#b89660",
+          "#ccb38b",
+          "#dccbaf",
+          "#ede3d3"
+        ]
+      },
+      "gold-faint": {
+        "role": "secondary",
+        "displayName": "Gold Faint",
+        "canonical": "rgba(184, 150, 96, 0.12)",
+        "tonalRamp": [
+          "#372c1e",
+          "#594830",
+          "#7c6541",
+          "#9e8153",
+          "#b89660",
+          "#ccb38b",
+          "#dccbaf",
+          "#ede3d3"
+        ]
+      },
+      "tier-apprentice": {
+        "role": "tertiary",
+        "displayName": "Apprentice Tier",
+        "canonical": "#9fbf7a",
+        "tonalRamp": [
+          "#313725",
+          "#4e5b3b",
+          "#6c7f52",
+          "#89a469",
+          "#9fbf7a",
+          "#bad09d",
+          "#d1ddbb",
+          "#e8ebd8"
+        ]
+      },
+      "tier-seasoned": {
+        "role": "tertiary",
+        "displayName": "Seasoned Tier",
+        "canonical": "#dcbd84",
+        "tonalRamp": [
+          "#403627",
+          "#6a5a40",
+          "#937e59",
+          "#bda271",
+          "#dcbd84",
+          "#e5cea4",
+          "#eddcbf",
+          "#f4ebda"
+        ]
+      },
+      "tier-fearsome": {
+        "role": "tertiary",
+        "displayName": "Fearsome Tier",
+        "canonical": "#e5765c",
+        "tonalRamp": [
+          "#42241d",
+          "#6e3a2e",
+          "#99503f",
+          "#c4664f",
+          "#e5765c",
+          "#eb9c88",
+          "#f1bcad",
+          "#f6dcd2"
+        ]
+      },
+      "tier-legendary": {
+        "role": "tertiary",
+        "displayName": "Legendary Tier",
+        "canonical": "#e5455c",
+        "tonalRamp": [
+          "#42181d",
+          "#6e242e",
+          "#99303f",
+          "#c43c4f",
+          "#e5455c",
+          "#eb7a88",
+          "#f1a6ad",
+          "#f6d3d2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero title word only, uppercase, over the plate."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Every h2."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card, row and roster names; italic Grenze in gold for subtitles."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The paragraph under a heading, in bone-2."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, max 64ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Footer column heads, dialog sub-heads, inline captions. Sentence case."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Every button and nav link."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Legal and fine print."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-1",
+        "value": "0 2px 6px rgba(0, 0, 0, 0.35), 0 10px 24px -12px rgba(0, 0, 0, 0.6)",
+        "purpose": "Resting cards, reels, mosaic tiles, filter bar."
+      },
+      {
+        "name": "shadow-2",
+        "value": "0 6px 14px rgba(0, 0, 0, 0.4), 0 28px 60px -24px rgba(0, 0, 0, 0.8)",
+        "purpose": "Modals and hovered folios."
+      },
+      {
+        "name": "silk-glow",
+        "value": "0 4px 14px -4px rgba(194, 26, 54, 0.55)",
+        "purpose": "Primary silk button at rest and active chip."
+      },
+      {
+        "name": "silk-glow-hover",
+        "value": "0 10px 24px -8px rgba(229, 69, 92, 0.6)",
+        "purpose": "Primary silk button on hover: a deeper, softer drop with no zero-offset ring."
+      },
+      {
+        "name": "thread-glow",
+        "value": "drop-shadow(0 0 4px rgba(229, 69, 92, 0.6))",
+        "purpose": "Hero stitch, nav underline, legendary pip, spool meter."
+      },
+      {
+        "name": "spine-shadow",
+        "value": "drop-shadow(0 2px 4px rgba(229, 69, 92, 0.45))",
+        "purpose": "The home spine, lying over the sections."
+      },
+      {
+        "name": "tier-shadow",
+        "value": "0 18px 40px -20px color-mix(in srgb, var(--tier) 40%, transparent)",
+        "purpose": "Hovered boss plaque."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for every transition and draw."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Looping scroll cue."
+      },
+      {
+        "name": "curtain",
+        "value": "550ms cubic-bezier(0.76, 0, 0.24, 1)",
+        "purpose": "Crimson page-transition curtain wiping by clip-path."
+      },
+      {
+        "name": "dur-1",
+        "value": "140ms",
+        "purpose": "Press and lift transforms."
+      },
+      {
+        "name": "dur-2",
+        "value": "240ms",
+        "purpose": "Color and border changes."
+      },
+      {
+        "name": "dur-3",
+        "value": "480ms",
+        "purpose": "Card lifts, underline draws, filter changes."
+      },
+      {
+        "name": "layout-spring",
+        "value": "spring stiffness 420-500, damping 36-40",
+        "purpose": "Nav thread and active chip sliding between items."
+      },
+      {
+        "name": "spine-spring",
+        "value": "spring stiffness 90, damping 26, mass 0.4; full length at 82% scroll",
+        "purpose": "Home spine drawing in with scroll."
+      },
+      {
+        "name": "sigil-turn",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Sigil tilt on hover; the silk re-stitch runs 1.1s."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "520px"
+      },
+      {
+        "name": "ledger-compact",
+        "value": "560px"
+      },
+      {
+        "name": "sheet",
+        "value": "640px"
+      },
+      {
+        "name": "strip-single",
+        "value": "800px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "stack",
+        "value": "960px"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Silk Button",
+      "kind": "button",
+      "refersTo": "button-silk",
+      "description": "The single primary action per view.",
+      "html": "<button class=\"ds-btn ds-btn-silk\">Explore Pharloom <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; gap:.6em; min-height:48px; padding:.7rem 1.35rem; font-family:var(--display, Grenze, Georgia, serif); font-size:1.12rem; font-weight:600; letter-spacing:.04em; color:#ece4d6; background:transparent; border:1px solid rgba(184,150,96,.28); border-radius:3px; cursor:pointer; transition:transform 140ms cubic-bezier(.16,1,.3,1), background-color 240ms cubic-bezier(.16,1,.3,1), border-color 240ms cubic-bezier(.16,1,.3,1), box-shadow 240ms cubic-bezier(.16,1,.3,1); } .ds-btn svg { width:1.05em; height:1.05em; } .ds-btn:hover { border-color:#b89660; transform:translateY(-1px); } .ds-btn:active { transform:scale(.97); transition-duration:60ms; } .ds-btn:focus-visible { outline:2px solid #dcbd84; outline-offset:3px; } .ds-btn-silk { background:#c21a36; border-color:#e5455c; box-shadow:0 4px 14px -4px rgba(194,26,54,.55); } .ds-btn-silk:hover { background:#d2203e; border-color:#f07184; box-shadow:0 10px 24px -8px rgba(229,69,92,.6); }"
+    },
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button-default",
+      "description": "Outlined secondary action in gold hairline.",
+      "html": "<button class=\"ds-btn-line\">Meet the cast</button>",
+      "css": ".ds-btn-line { display:inline-flex; align-items:center; min-height:48px; padding:.7rem 1.35rem; font-family:Grenze, Georgia, serif; font-size:1.12rem; font-weight:600; letter-spacing:.04em; color:#ece4d6; background:transparent; border:1px solid rgba(184,150,96,.28); border-radius:3px; cursor:pointer; transition:transform 140ms cubic-bezier(.16,1,.3,1), border-color 240ms cubic-bezier(.16,1,.3,1); } .ds-btn-line:hover { border-color:#b89660; transform:translateY(-1px); } .ds-btn-line:active { transform:scale(.97); } .ds-btn-line:focus-visible { outline:2px solid #dcbd84; outline-offset:3px; }"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Filter bar search field.",
+      "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m21 21-4.3-4.3\"/></svg><input type=\"search\" placeholder=\"Search characters\" /></label>",
+      "css": ".ds-search { position:relative; display:flex; align-items:center; max-width:360px; } .ds-search svg { position:absolute; left:12px; width:18px; height:18px; color:#978b7b; pointer-events:none; } .ds-search input { width:100%; min-height:44px; padding:0 16px 0 40px; font-family:\"Alegreya Sans\", sans-serif; font-size:1rem; color:#ece4d6; background:#0c0908; border:1px solid rgba(184,150,96,.28); border-radius:3px; transition:border-color 240ms; } .ds-search input::placeholder { color:#978b7b; } .ds-search input:focus { outline:none; border-color:#e5455c; box-shadow:0 0 0 3px rgba(229,69,92,.15); }"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip-active",
+      "description": "Pill filters; the crimson pill marks the active one.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip is-active\">All</button><button class=\"ds-chip\">Allies</button><button class=\"ds-chip\">Wanderers</button></div>",
+      "css": ".ds-chips { display:flex; gap:4px; } .ds-chip { min-height:40px; padding:0 .95rem; font-family:\"Alegreya Sans\", sans-serif; font-size:.98rem; color:#c2b6a4; background:transparent; border:0; border-radius:100px; cursor:pointer; transition:color 240ms, background-color 240ms; } .ds-chip:hover { color:#ece4d6; } .ds-chip:focus-visible { outline:2px solid #dcbd84; outline-offset:3px; } .ds-chip.is-active { color:#ece4d6; background:#c21a36; box-shadow:0 4px 14px -6px rgba(194,26,54,.8); }"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Roles, categories and the sample-content label.",
+      "html": "<span class=\"ds-tag\">Ally</span> <span class=\"ds-tag ds-tag-sample\">Sample</span>",
+      "css": ".ds-tag { display:inline-flex; padding:.12rem .6rem; font-family:\"Alegreya Sans\", sans-serif; font-size:.88rem; line-height:1.5; color:#c2b6a4; border:1px solid rgba(184,150,96,.28); border-radius:100px; } .ds-tag-sample { color:#f3c6a0; border-color:rgba(229,118,92,.6); background:rgba(229,118,92,.1); }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Fixed bar with the sliding crimson thread under the active link; the unofficial tag stacks under the name on phones.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-word\" href=\"#\">The Pharloom Archive <span>Unofficial fan site</span></a><a class=\"ds-link is-active\" href=\"#\">World</a><a class=\"ds-link\" href=\"#\">Characters</a><a class=\"ds-link\" href=\"#\">Bosses</a></nav>",
+      "css": ".ds-nav { display:flex; align-items:center; gap:.15rem; height:68px; padding:0 1.5rem; background:rgba(12,9,8,.82); backdrop-filter:blur(14px) saturate(1.2); border-bottom:1px solid rgba(184,150,96,.12); } .ds-word { display:inline-flex; align-items:center; gap:.6rem; margin-right:auto; font-family:Grenze, Georgia, serif; font-size:1.4rem; font-weight:600; color:#ece4d6; text-decoration:none; } .ds-word span { font-family:\"Alegreya Sans\", sans-serif; font-size:.75rem; padding:.3rem .45rem; color:#dcbd84; border:1px solid rgba(184,150,96,.28); border-radius:100px; } .ds-link { position:relative; display:inline-flex; align-items:center; min-height:44px; padding:0 .7rem; font-family:Grenze, Georgia, serif; font-size:1.12rem; font-weight:500; color:#c2b6a4; text-decoration:none; transition:color 240ms cubic-bezier(.16,1,.3,1); } .ds-link:hover, .ds-link.is-active { color:#ece4d6; } .ds-link:focus-visible { outline:2px solid #dcbd84; outline-offset:3px; } .ds-link.is-active::after { content:\"\"; position:absolute; left:.7rem; right:.7rem; bottom:8px; height:2px; background:#e5455c; border-radius:2px; box-shadow:0 0 10px rgba(229,69,92,.6); } @media (max-width:520px) { .ds-word { display:grid; row-gap:2px; } .ds-word span { justify-self:start; font-size:.68rem; padding:.15rem .4rem; } }"
+    },
+    {
+      "name": "Folio Card",
+      "kind": "card",
+      "refersTo": "card-folio",
+      "description": "Character card with medal glow over a dashed seam; the role and region line sits under the name.",
+      "html": "<article class=\"ds-folio\"><div class=\"ds-folio-medal\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#b89660\" stroke-width=\"1.5\"/><path d=\"M20 62 C 40 30, 60 80, 80 40\" fill=\"none\" stroke=\"#c21a36\" stroke-width=\"4.5\" stroke-linecap=\"round\"/></svg></div><div class=\"ds-folio-body\"><h3>Hornet</h3><p class=\"ds-folio-title\">Princess-protector</p><p class=\"ds-folio-role\">Protagonist · Moss Grotto</p><p class=\"ds-folio-sum\">A wanderer climbing toward the Citadel.</p></div></article>",
+      "css": ".ds-folio { max-width:320px; background:linear-gradient(180deg,#1c1615,#141010); border:1px solid rgba(184,150,96,.12); border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,.35), 0 10px 24px -12px rgba(0,0,0,.6); transition:transform 480ms cubic-bezier(.16,1,.3,1), border-color 480ms, box-shadow 480ms; } .ds-folio:hover { transform:translateY(-2px); border-color:rgba(184,150,96,.28); box-shadow:0 6px 14px rgba(0,0,0,.4), 0 28px 60px -24px rgba(0,0,0,.8); } .ds-folio-medal { display:grid; place-items:center; padding:2rem 0 1.5rem; background:radial-gradient(closest-side, rgba(194,26,54,.24), transparent 85%); border-bottom:1px dashed rgba(184,150,96,.12); } .ds-folio-body { padding:1.5rem; display:grid; gap:.25rem; } .ds-folio-role { margin-top:.75rem; font-size:.92rem; color:#978b7b; font-family:\"Alegreya Sans\", sans-serif; } .ds-folio h3 { margin:0; font-family:Grenze, Georgia, serif; font-weight:600; font-size:2rem; line-height:1.04; color:#ece4d6; } .ds-folio-title { font-family:Grenze, Georgia, serif; font-style:italic; color:#c2b6a4; } .ds-folio-sum { color:#c2b6a4; margin-top:.75rem; font-family:\"Alegreya Sans\", sans-serif; }"
+    },
+    {
+      "name": "Boss Plaque",
+      "kind": "card",
+      "refersTo": "card-plaque",
+      "description": "Boss card with gold corner brackets and a tier-colored crest glow.",
+      "html": "<article class=\"ds-plaque\"><div class=\"ds-plaque-crest\"></div><div class=\"ds-plaque-body\"><h3>Lace</h3><p>Deep Docks</p></div></article>",
+      "css": ".ds-plaque { --tier:#e5765c; position:relative; max-width:320px; background:#141010; border:1px solid rgba(184,150,96,.12); border-radius:3px; overflow:hidden; transition:transform 480ms cubic-bezier(.16,1,.3,1), border-color 480ms, box-shadow 480ms; } .ds-plaque::before, .ds-plaque::after { content:\"\"; position:absolute; width:18px; height:18px; border:solid #b89660; opacity:.7; } .ds-plaque::before { top:8px; left:8px; border-width:1px 0 0 1px; } .ds-plaque::after { bottom:8px; right:8px; border-width:0 1px 1px 0; } .ds-plaque:hover { transform:translateY(-2px); border-color:rgba(184,150,96,.28); box-shadow:0 18px 40px -20px color-mix(in srgb, var(--tier) 40%, transparent); } .ds-plaque-crest { height:150px; background:radial-gradient(50% 70% at 50% 100%, color-mix(in srgb, var(--tier) 30%, transparent), transparent 75%), repeating-linear-gradient(135deg, rgba(255,255,255,.015) 0 2px, transparent 2px 9px), #0c0908; border-bottom:1px solid rgba(184,150,96,.12); } .ds-plaque-body { padding:1.5rem; } .ds-plaque h3 { margin:0; font-family:Grenze, Georgia, serif; font-weight:600; font-size:2.6rem; line-height:.95; color:#ece4d6; } .ds-plaque p { margin:.5rem 0 0; color:#978b7b; font-family:\"Alegreya Sans\", sans-serif; }"
+    },
+    {
+      "name": "Thread Link",
+      "kind": "custom",
+      "refersTo": "thread-link",
+      "description": "Inline link whose crimson underline draws in from the left.",
+      "html": "<a class=\"ds-thread\" href=\"#\">Read the full chronicle</a>",
+      "css": ".ds-thread { color:#c2b6a4; text-decoration:none; padding-bottom:2px; font-family:\"Alegreya Sans\", sans-serif; background:linear-gradient(#e5455c,#e5455c) left 100% / 0% 1px no-repeat; transition:background-size 480ms cubic-bezier(.16,1,.3,1), color 240ms; } .ds-thread:hover, .ds-thread:focus-visible { background-size:100% 1px; color:#ece4d6; outline:none; }"
+    },
+    {
+      "name": "Arsenal Ledger Row",
+      "kind": "custom",
+      "refersTo": "arsenal-ledger",
+      "description": "Stitched ledger entry: diamond knot on a crimson dashed spine, authored sigil, name, summary and a round toggle.",
+      "html": "<ul class=\"ds-ledger\"><li class=\"ds-entry\"><svg class=\"ds-entry-sigil\" viewBox=\"0 0 200 200\" width=\"72\" height=\"72\"><path d=\"M100 34 L106 128 L100 172 L94 128 Z\" fill=\"#ece4d6\"/><path d=\"M86 128 H114\" stroke=\"#dcbd84\" stroke-width=\"3\" fill=\"none\"/><path d=\"M100 49 C 140 60, 150 110, 120 132 S 64 150, 70 178\" stroke=\"#e5455c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg><div class=\"ds-entry-body\"><h3>Needle</h3><p>A long, silk-bound blade.</p></div><button class=\"ds-entry-toggle\" aria-expanded=\"false\" aria-label=\"Show details\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg></button></li><li class=\"ds-entry is-open\"><svg class=\"ds-entry-sigil\" viewBox=\"0 0 200 200\" width=\"72\" height=\"72\"><path d=\"M92 48 H108 V58 C 132 60, 128 112, 146 140 V150 H54 V140 C 72 112, 68 60, 92 58 Z\" fill=\"#ece4d6\"/><path d=\"M100 30 V48 M70 150 H130\" stroke=\"#dcbd84\" stroke-width=\"3\" fill=\"none\"/><path d=\"M100 164 m-7 0 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0\" stroke=\"#e5455c\" stroke-width=\"4\" fill=\"none\"/></svg><div class=\"ds-entry-body\"><h3>Magma Bell</h3><p>A tool that wards off heat.</p></div><button class=\"ds-entry-toggle\" aria-expanded=\"true\" aria-label=\"Hide details\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg></button></li></ul>",
+      "css": ".ds-ledger { list-style:none; margin:0; padding:0 0 0 2rem; border-left:2px dashed rgba(194,26,54,.45); max-width:640px; } .ds-entry { position:relative; display:grid; grid-template-columns:72px 1fr 44px; gap:1.5rem; align-items:start; padding:1.5rem 0; border-bottom:1px solid rgba(184,150,96,.12); } .ds-entry::before { content:\"\"; position:absolute; left:calc(-2rem - 6px); top:calc(1.5rem + 30px); width:10px; height:10px; background:#0c0908; border:2px solid #dcbd84; transform:rotate(45deg); } .ds-entry.is-open::before { background:#e5455c; border-color:#e5455c; } .ds-entry-sigil { transition:transform 700ms cubic-bezier(.16,1,.3,1); } .ds-entry:hover .ds-entry-sigil { transform:rotate(-8deg) scale(1.05); } .ds-entry-body { display:grid; gap:.5rem; padding-top:.5rem; } .ds-entry h3 { margin:0; font-family:Grenze, Georgia, serif; font-weight:600; font-size:2rem; line-height:1.04; color:#ece4d6; } .ds-entry p { margin:0; color:#c2b6a4; font-family:\"Alegreya Sans\", sans-serif; max-width:62ch; } .ds-entry-toggle { display:grid; place-items:center; width:44px; height:44px; margin-top:.5rem; background:none; border:1px solid rgba(184,150,96,.28); border-radius:50%; color:#c2b6a4; cursor:pointer; transition:border-color 240ms, color 240ms, transform 140ms cubic-bezier(.16,1,.3,1); } .ds-entry-toggle:hover { border-color:#b89660; color:#ece4d6; } .ds-entry-toggle:active { transform:scale(.94); } .ds-entry-toggle:focus-visible { outline:2px solid #dcbd84; outline-offset:3px; } .ds-entry-toggle svg { width:18px; height:18px; transition:transform 480ms cubic-bezier(.16,1,.3,1); } .ds-entry-toggle[aria-expanded=\"true\"] svg { transform:rotate(180deg); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Woven Reliquary",
+    "overview": "The site is a dark reliquary of cloth and metal. A warm soot ground (never pure black) carries a faint woven grain across the whole page, as if every surface were stitched into the same bolt of fabric. One crimson silk thread is the spine of the system: it is drawn through the hero title, drops onto the primary action and leaves it as one continuous spine that runs the home page's margins, crossing at every section boundary until it ends on the journal spool; it also underlines links and the active nav item, marks list bullets, fills progress, and closes the page across the footer's top seam. Bell gold supplies the hairlines, ornament and quiet metadata; bone carries the reading.\n\nDensity is unhurried. Sections breathe on a 7rem block rhythm, reading is capped at 52 to 64 characters, and catalogue pages use roomy cards and ledgers rather than dense tables. Imagery is original: layered-silhouette SVG plates with parallax depth (with a separate narrow composition for the hero on phones), and authored sigils in gold, bone and silk whose silk stroke re-stitches on hover. Sigils stand in for characters, bosses and every arsenal entry; generic icon glyphs are reserved for UI controls. No raster game art ships.\n\nMotion is exponential ease-out throughout. Threads draw by path length, the page changes behind a crimson curtain wiping by clip-path, headings unmask, and every effect collapses to an instant change under reduced motion.",
+    "keyCharacteristics": [
+      "Warm soot ground with a woven 1px grain overlay and a crimson vignette at the top of the page.",
+      "One crimson thread as the connective device: a single measured spine on the home page, plus drawn lines, underlines, bullets, progress and active states.",
+      "Gold hairlines (28% and 12% alpha) for every border; dashed \"seam\" rules for sewn edges.",
+      "Grenze, thorned and medieval, for display, labels and buttons; Alegreya Sans for reading.",
+      "Small corners (3px and 6px) with pills reserved for tags, chips and switches.",
+      "Original layered SVG plates and authored sigils as the only imagery.",
+      "Metadata sits under its heading in bell-gold-hi, never above it."
+    ],
+    "rules": [
+      {
+        "name": "The One Thread Rule",
+        "body": "Crimson means silk. It appears as a line, a fill on the single primary action, or an \"on\" state. The arsenal strip is the one full crimson field on the home page; no other section gets a crimson background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Black Rule",
+        "body": "The ground is soot (#0c0908), never #000. Overlays and shades are tinted the same warm black (rgba(12, 9, 8, ...) or rgba(10, 7, 6, ...)).",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold Is Structure Rule",
+        "body": "Gold draws borders, ornament and metadata. It is never a button fill or a large surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Display Voice Rule",
+        "body": "Anything a hand would click or a plaque would name (buttons, nav links, labels, card names, dates as numerals) is set in Grenze. Running text is never set in Grenze.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Costume Rule",
+        "body": "Wide letter-spacing and uppercase belong only to the hero title lockup (\"Hollow Knight\" set at 0.22em above the display word). Labels keep 0.03em and sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Meta Below Rule",
+        "body": "A heading leads its block. Category, count, role and region lines sit under the heading, never as a small line above it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Shadow Rule",
+        "body": "Every shadow is blurred and offset downward. There are no hard, zero-blur offset shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Glow Is Silk Rule",
+        "body": "A colored glow is only ever crimson, and only on the thread or the primary action.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the ground warm soot (#0c0908) with the woven grain overlay; tint every scrim the same warm black.",
+      "Do express crimson as a thread: a drawn line, an underline, a bullet, a progress fill or an \"on\" state.",
+      "Do use gold-line (28%) for interactive borders and gold-faint (12%) for resting dividers.",
+      "Do set buttons, nav, labels and card names in Grenze; set reading in Alegreya Sans at 1.6 line-height and under 64ch.",
+      "Do draw lines by path length and transition pages with the crimson curtain, on exponential ease-out (cubic-bezier(0.16, 1, 0.3, 1)) with 140, 240 and 480ms durations.",
+      "Do honor reduced motion: every draw, parallax and curtain becomes an instant state.",
+      "Do keep touch targets at 44px or more and disable hover lifts on touch screens.",
+      "Do label sample content with the sample tag and keep the unofficial fan-site tag in the nav at every width.",
+      "Do put meta lines (role, region, count, category) under the heading they describe, in bell-gold-hi.",
+      "Do give every named thing (character, boss, arsenal entry) an authored sigil; keep Lucide icons for controls.",
+      "Do let the home page carry one continuous thread from the primary action to the journal spool."
+    ],
+    "donts": [
+      "Don't use pure black, neon glows, or any glow color other than crimson.",
+      "Don't fill large surfaces with crimson beyond the single arsenal strip.",
+      "Don't use gold as a button fill or a background field.",
+      "Don't use hard, zero-blur offset shadows.",
+      "Don't set small uppercase tracked labels or eyebrow lines above headings; the only tracked uppercase is the hero title lockup.",
+      "Don't ship game screenshots, logos, key art or likenesses; imagery is original SVG.",
+      "Don't use the tier colors outside the difficulty rating.",
+      "Don't add per-section divider threads or a second margin thread beside the home spine.",
+      "Don't represent archive entries with generic icon glyphs.",
+      "Don't crop display headings with overflow:hidden; reveal masks use clip-path insets with room for the letterforms."
+    ]
+  }
+}

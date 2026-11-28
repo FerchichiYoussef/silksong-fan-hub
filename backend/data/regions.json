@@ -1,0 +1,182 @@
+[
+  {
+    "id": "moss-grotto",
+    "name": "Moss Grotto",
+    "act": 1,
+    "tagline": "Where the climb begins, in green dark and soft light.",
+    "description": "A cavern choked with luminous moss and creeping roots. Hornet wakes here, far from home, and the grotto teaches her the first steps of a long ascent.",
+    "details": [
+      "Hornet's starting point in Pharloom.",
+      "Home to the Moss Mother, the first great foe.",
+      "Leads toward the humble village of Bone Bottom."
+    ],
+    "motif": "grotto",
+    "palette": { "sky": ["#0d1a12", "#1f3a1e"], "layers": ["#173020", "#10221a", "#08130d"], "glow": "#b8e07a", "mote": "#c9ee8a" },
+    "spoiler": false
+  },
+  {
+    "id": "the-marrow",
+    "name": "The Marrow",
+    "act": 1,
+    "tagline": "Caverns ribbed with the bones of giants.",
+    "description": "Vast hollows framed by ancient skeletons, where pilgrims pass beneath ribcages the size of cathedrals and something enormous moves beneath the floor.",
+    "details": [
+      "Bone arches and dusty tunnels.",
+      "The Bell Beast lurks beneath its ground.",
+      "Linked to the bell roads that cross the kingdom."
+    ],
+    "motif": "bones",
+    "palette": { "sky": ["#1a1410", "#3a2c20"], "layers": ["#2e241b", "#1e1812", "#100c09"], "glow": "#e8cfa0", "mote": "#f0dcb4" },
+    "spoiler": false
+  },
+  {
+    "id": "deep-docks",
+    "name": "Deep Docks",
+    "act": 1,
+    "tagline": "Furnaces, chains and the roar of molten work.",
+    "description": "An industrial underworld of forges and loading cranes, lit by magma and loud with the hammering of workers who never see the sky.",
+    "details": [
+      "The first true duel with Lace happens here.",
+      "Home of the Forge Daughter's furnaces.",
+      "Heat and hazards everywhere: watch your footing."
+    ],
+    "motif": "docks",
+    "palette": { "sky": ["#1c0806", "#5a1a0c"], "layers": ["#3a120a", "#240a06", "#120403"], "glow": "#ff8a3a", "mote": "#ffb070" },
+    "spoiler": false
+  },
+  {
+    "id": "far-fields",
+    "name": "Far Fields",
+    "act": 1,
+    "tagline": "Open grass and wind under a pale sky.",
+    "description": "Rolling, windswept plains where the kingdom finally opens up, and giants sleep on the horizon.",
+    "details": [
+      "One of the most open regions on the climb.",
+      "Fourth Chorus rises here.",
+      "Wind and distance make it feel lonely."
+    ],
+    "motif": "fields",
+    "palette": { "sky": ["#2a2418", "#7a6440"], "layers": ["#4a3e26", "#2e2618", "#17130c"], "glow": "#f4d58a", "mote": "#ffe6a6" },
+    "spoiler": false
+  },
+  {
+    "id": "greymoor",
+    "name": "Greymoor",
+    "act": 1,
+    "tagline": "Rain, fog and a tavern light in the gloom.",
+    "description": "A drowned moorland under constant rain. Travellers shelter at the Halfway Home, while Moorwing circles the grey sky above.",
+    "details": [
+      "The Halfway Home tavern offers rest and company.",
+      "Moorwing hunts from the clouds.",
+      "Some of the moodiest weather in Pharloom."
+    ],
+    "motif": "moor",
+    "palette": { "sky": ["#14181c", "#3a444c"], "layers": ["#262e34", "#181e22", "#0c0f12"], "glow": "#d9e2e8", "mote": "#c8d4dc" },
+    "spoiler": false
+  },
+  {
+    "id": "bellhart",
+    "name": "Bellhart",
+    "act": 1,
+    "tagline": "A town that rings at every hour.",
+    "description": "A settlement of bell towers and narrow streets, once lively, now under the shadow of the Widow who weaves above it.",
+    "details": [
+      "A hub of shops and townsfolk.",
+      "The Widow holds court here.",
+      "Bells are everywhere: rung, hung and broken."
+    ],
+    "motif": "bells",
+    "palette": { "sky": ["#1a0c10", "#4a1c24"], "layers": ["#341418", "#220c10", "#120608"], "glow": "#e8b860", "mote": "#f2cf86" },
+    "spoiler": false
+  },
+  {
+    "id": "shellwood",
+    "name": "Shellwood",
+    "act": 1,
+    "tagline": "A forest grown from shell and spiral.",
+    "description": "A strange woodland where stems curl like seashells and the canopy glows pale teal. Sister Splinter guards its depths.",
+    "details": [
+      "Spiralling, shell-like flora.",
+      "Sister Splinter waits within.",
+      "Quieter and stranger than the regions around it."
+    ],
+    "motif": "shells",
+    "palette": { "sky": ["#0c1a1a", "#1e4a48"], "layers": ["#163634", "#0e2422", "#071312"], "glow": "#8ee8d8", "mote": "#b4f2e6" },
+    "spoiler": false
+  },
+  {
+    "id": "blasted-steps",
+    "name": "Blasted Steps",
+    "act": 1,
+    "tagline": "Sun-scorched stairs to the Citadel's gate.",
+    "description": "A wind-blasted climb of sand and stone toward the Citadel. The Last Judge stands guard at the top, weighing every pilgrim who arrives.",
+    "details": [
+      "The pilgrims' final road to the summit.",
+      "The Last Judge guards the gate.",
+      "Heat, sand and long drops."
+    ],
+    "motif": "steps",
+    "palette": { "sky": ["#2a1408", "#a0521e"], "layers": ["#6a3414", "#40200c", "#1e0f06"], "glow": "#ffc070", "mote": "#ffd49a" },
+    "spoiler": false
+  },
+  {
+    "id": "bilewater",
+    "name": "Bilewater",
+    "act": 2,
+    "tagline": "A foul swamp of pipes and poison.",
+    "description": "A fetid mire where the Citadel's waste runs out among rusted pipes and reeds, ruled by the bloated Groal.",
+    "details": [
+      "Toxic water and treacherous ground.",
+      "Groal the Great rules the mire.",
+      "Grim, but hiding plenty for patient explorers."
+    ],
+    "motif": "swamp",
+    "palette": { "sky": ["#121608", "#384018"], "layers": ["#2a3010", "#1a1e0a", "#0c0e05"], "glow": "#c8d860", "mote": "#dce87a" },
+    "spoiler": false
+  },
+  {
+    "id": "the-citadel",
+    "name": "The Citadel",
+    "act": 2,
+    "tagline": "Gilded halls at the summit of the kingdom.",
+    "description": "The shining seat of Pharloom's power: choral chambers, clockwork machinery and gilded vaults. It is the place every pilgrim climbs toward, and where its secrets wait.",
+    "details": [
+      "The goal of Hornet's ascent.",
+      "Home to the Cogwork Dancers and Trobbio.",
+      "Splendid above, and much darker underneath."
+    ],
+    "motif": "citadel",
+    "palette": { "sky": ["#140c06", "#4a3216"], "layers": ["#3a2810", "#24180a", "#120c05"], "glow": "#f2cc78", "mote": "#ffe2a0" },
+    "spoiler": false
+  },
+  {
+    "id": "mount-fay",
+    "name": "Mount Fay",
+    "act": 2,
+    "tagline": "A frozen peak above the clouds.",
+    "description": "An icy summit swept by freezing winds, where the air is thin and the climb is unforgiving.",
+    "details": [
+      "Cold, high and dangerous.",
+      "Some of the hardest platforming in the kingdom.",
+      "Its view over Pharloom rewards the climb."
+    ],
+    "motif": "peak",
+    "palette": { "sky": ["#0e141c", "#3c5068"], "layers": ["#2a3a4c", "#1a2634", "#0c121a"], "glow": "#e6f2ff", "mote": "#ffffff" },
+    "spoiler": false
+  },
+  {
+    "id": "the-slab",
+    "name": "The Slab",
+    "act": 2,
+    "tagline": "A prison cut into cold stone.",
+    "description": "A grim penitentiary of cells and chains, where the kingdom hides those it would rather forget.",
+    "details": [
+      "Bars, chains and cold grey stone.",
+      "The First Sinner is held somewhere within.",
+      "Marked as a spoiler for how Hornet comes to see it."
+    ],
+    "motif": "prison",
+    "palette": { "sky": ["#100c0e", "#302428"], "layers": ["#241a1e", "#181214", "#0c090a"], "glow": "#d04050", "mote": "#e87080" },
+    "spoiler": true
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "moss-mother",
+    "name": "Moss Mother",
+    "region": "Moss Grotto",
+    "difficulty": "apprentice",
+    "emblem": "moth",
+    "spoiler": false,
+    "summary": "The first great foe of the climb: a heavy, moss-cloaked creature that guards the grotto where Hornet's journey begins.",
+    "details": [
+      "Its charges are telegraphed. Watch the wind-up, step aside and punish the recovery.",
+      "A fight for learning Hornet's rhythm: strike, bind silk, keep moving.",
+      "Healing mid-fight is safest straight after it commits to a charge."
+    ],
+    "tags": ["first boss", "moss", "tutorial"]
+  },
+  {
+    "id": "bell-beast",
+    "name": "Bell Beast",
+    "region": "The Marrow",
+    "difficulty": "apprentice",
+    "emblem": "bell",
+    "spoiler": false,
+    "summary": "A great burrowing beast that bursts from the ground beneath the Marrow, linked to the bell roads that let travellers cross the kingdom.",
+    "details": [
+      "Watch the ground for signs of where it will surface.",
+      "Stay airborne when it erupts, then strike while it is exposed.",
+      "What happens to it after the fight matters to how Hornet travels Pharloom."
+    ],
+    "tags": ["burrower", "bellway", "travel"]
+  },
+  {
+    "id": "lace-docks",
+    "name": "Lace",
+    "region": "Deep Docks",
+    "difficulty": "seasoned",
+    "emblem": "thorn",
+    "spoiler": false,
+    "summary": "The first true duel. Lace is quick, precise and fond of punishing anyone who swings carelessly.",
+    "details": [
+      "Her lunges cover long distances. Don't assume you're safe at range.",
+      "Patience beats aggression: wait for her committed attacks, then answer.",
+      "Learning to read a fencer's stance pays off in later duels."
+    ],
+    "tags": ["duel", "rival", "fencer"]
+  },
+  {
+    "id": "fourth-chorus",
+    "name": "Fourth Chorus",
+    "region": "Far Fields",
+    "difficulty": "seasoned",
+    "emblem": "harp",
+    "spoiler": false,
+    "summary": "A towering construct rising from the Far Fields. Its sheer scale turns the arena into an obstacle course.",
+    "details": [
+      "Its body is the battlefield. Find the parts you can reach and strike them in turn.",
+      "Mind falling debris and the ground shaking beneath you.",
+      "A spectacle fight that rewards keeping calm and moving."
+    ],
+    "tags": ["giant", "construct", "fields"]
+  },
+  {
+    "id": "moorwing",
+    "name": "Moorwing",
+    "region": "Greymoor",
+    "difficulty": "seasoned",
+    "emblem": "wing",
+    "spoiler": false,
+    "summary": "A winged terror of the rain-soaked moor that hunts from the air and dives without warning.",
+    "details": [
+      "Aerial bosses reward vertical control: practise striking downward and upward.",
+      "Its dives sweep wide, so move early rather than late.",
+      "Fight from the edges when the arena allows it."
+    ],
+    "tags": ["flyer", "moor", "aerial"]
+  },
+  {
+    "id": "sister-splinter",
+    "name": "Sister Splinter",
+    "region": "Shellwood",
+    "difficulty": "seasoned",
+    "emblem": "shell",
+    "spoiler": false,
+    "summary": "A guardian of Shellwood whose thorned, splintering reach fills the arena with hazards.",
+    "details": [
+      "Watch the whole arena, not only the boss: hazards appear around you.",
+      "Short bursts of damage are safer than long combos.",
+      "Learn which of her reaches can be jumped and which must be dodged."
+    ],
+    "tags": ["shellwood", "guardian", "hazards"]
+  },
+  {
+    "id": "widow",
+    "name": "Widow",
+    "region": "Bellhart",
+    "difficulty": "seasoned",
+    "emblem": "spool",
+    "spoiler": false,
+    "summary": "A silk-weaving sovereign of Bellhart who strings the battlefield with threads and bells.",
+    "details": [
+      "Threads crossing the arena signal where attacks are about to fall.",
+      "Her patterns repeat. Learn them and the fight opens up.",
+      "Victory here unlocks something central to Pharloom's songs."
+    ],
+    "tags": ["bellhart", "threads", "song"]
+  },
+  {
+    "id": "forebrothers-signis-and-gron",
+    "name": "Forebrothers Signis & Gron",
+    "region": "Deep Docks",
+    "difficulty": "seasoned",
+    "emblem": "anvil",
+    "spoiler": false,
+    "summary": "Two foremen of the Docks who fight as a pair, one quick and one heavy, each covering the other's weakness.",
+    "details": [
+      "Two-on-one fights are about positioning: keep both foes on the same side of you.",
+      "Focus one down when you get a clean opening.",
+      "The heavier brother's slams have long recoveries. Make him pay."
+    ],
+    "tags": ["duo", "docks", "foremen"]
+  },
+  {
+    "id": "last-judge",
+    "name": "Last Judge",
+    "region": "Blasted Steps",
+    "difficulty": "fearsome",
+    "emblem": "gate",
+    "spoiler": false,
+    "summary": "The armoured warden of the road to the Citadel, who decides who is worthy to pass the gate.",
+    "details": [
+      "Heavy armour, heavy blows: dodge first, then strike.",
+      "Its burning attacks linger, so don't heal on scorched ground.",
+      "Beat it and the summit is finally within reach."
+    ],
+    "tags": ["gatekeeper", "citadel", "armour"]
+  },
+  {
+    "id": "groal-the-great",
+    "name": "Groal the Great",
+    "region": "Bilewater",
+    "difficulty": "fearsome",
+    "emblem": "skull",
+    "spoiler": false,
+    "summary": "A bloated lord of the Bilewater swamp who rules the mire and fights dirty in its foul waters.",
+    "details": [
+      "The swamp itself is hostile, so treat the terrain as a second enemy.",
+      "Clear the lesser foes when they pile on before you commit to the boss.",
+      "A test of endurance more than reflexes."
+    ],
+    "tags": ["swamp", "bilewater", "endurance"]
+  },
+  {
+    "id": "phantom",
+    "name": "Phantom",
+    "region": "Exhaust Organ",
+    "difficulty": "fearsome",
+    "emblem": "mask",
+    "spoiler": false,
+    "summary": "A spectral duellist haunting a vast organ of pipes, fast enough to punish any wasted movement.",
+    "details": [
+      "Its blade clashes with yours, so time your strikes to meet its attacks.",
+      "Keep healing for clear openings. It punishes greedy binds.",
+      "Many players call it one of the best-designed duels in the game."
+    ],
+    "tags": ["duel", "parry", "organ"]
+  },
+  {
+    "id": "cogwork-dancers",
+    "name": "Cogwork Dancers",
+    "region": "The Citadel",
+    "difficulty": "fearsome",
+    "emblem": "cog",
+    "spoiler": false,
+    "summary": "Clockwork performers of the Citadel who fight to a mechanical rhythm, a ballroom duet turned deadly.",
+    "details": [
+      "Their attacks follow a tempo. Listen to it as much as you watch.",
+      "Two dancers means two threats; stay where you can see both.",
+      "Elegant to watch, unforgiving to fight."
+    ],
+    "tags": ["clockwork", "duet", "citadel"]
+  },
+  {
+    "id": "trobbio",
+    "name": "Trobbio",
+    "region": "The Citadel",
+    "difficulty": "seasoned",
+    "emblem": "lantern",
+    "spoiler": false,
+    "summary": "A flamboyant showman of the Citadel who turns his battle into a stage act of flashes, fireworks and flourishes.",
+    "details": [
+      "The spectacle is a distraction: watch his body, not the sparks.",
+      "Hold your ground and strike during his bows.",
+      "One of the most theatrical encounters in Pharloom."
+    ],
+    "tags": ["showman", "stage", "citadel"]
+  },
+  {
+    "id": "first-sinner",
+    "name": "First Sinner",
+    "region": "The Slab",
+    "difficulty": "fearsome",
+    "emblem": "chains",
+    "spoiler": true,
+    "summary": "A prisoner held in the deepest cells of the Slab, whose story is best uncovered in the game.",
+    "details": [
+      "Expect fast, aggressive patterns and little room to breathe.",
+      "Save your silk for emergencies, not for chip damage.",
+      "Marked as a spoiler for its place in the story."
+    ],
+    "tags": ["prison", "slab", "secret"]
+  },
+  {
+    "id": "grand-mother-silk",
+    "name": "Grand Mother Silk",
+    "region": "The Citadel",
+    "difficulty": "fearsome",
+    "emblem": "crown",
+    "spoiler": true,
+    "summary": "The kingdom's sovereign, met at the end of the climb.",
+    "details": [
+      "The fight is as much about the story as about the strikes.",
+      "Keep moving, and watch the threads.",
+      "Marked as a spoiler: some things are better found than read."
+    ],
+    "tags": ["final", "sovereign", "silk"]
+  },
+  {
+    "id": "lost-lace",
+    "name": "Lost Lace",
+    "region": "The Abyss",
+    "difficulty": "legendary",
+    "emblem": "thorn",
+    "spoiler": true,
+    "summary": "A transformed rival waiting at the darkest depth of the late game. Many consider it the hardest duel in Pharloom.",
+    "details": [
+      "Everything the earlier duels taught you is tested at once.",
+      "Fight in short, disciplined bursts. Greed is punished immediately.",
+      "Marked as a spoiler for its place late in the story."
+    ],
+    "tags": ["late game", "duel", "abyss"]
+  }
+]

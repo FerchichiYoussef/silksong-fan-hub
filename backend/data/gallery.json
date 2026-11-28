@@ -1,0 +1,22 @@
+[
+  { "id": "plate-moss-grotto", "title": "Moss Grotto, first light", "category": "regions", "kind": "plate", "ref": "moss-grotto", "spoiler": false },
+  { "id": "plate-the-marrow", "title": "Under the ribs of the Marrow", "category": "regions", "kind": "plate", "ref": "the-marrow", "spoiler": false },
+  { "id": "plate-deep-docks", "title": "Deep Docks at shift change", "category": "regions", "kind": "plate", "ref": "deep-docks", "spoiler": false },
+  { "id": "plate-far-fields", "title": "Wind over the Far Fields", "category": "regions", "kind": "plate", "ref": "far-fields", "spoiler": false },
+  { "id": "plate-greymoor", "title": "Greymoor in the rain", "category": "regions", "kind": "plate", "ref": "greymoor", "spoiler": false },
+  { "id": "plate-bellhart", "title": "Bellhart's towers", "category": "regions", "kind": "plate", "ref": "bellhart", "spoiler": false },
+  { "id": "plate-shellwood", "title": "Spirals of Shellwood", "category": "regions", "kind": "plate", "ref": "shellwood", "spoiler": false },
+  { "id": "plate-blasted-steps", "title": "The Blasted Steps at noon", "category": "regions", "kind": "plate", "ref": "blasted-steps", "spoiler": false },
+  { "id": "plate-bilewater", "title": "Bilewater pipes", "category": "regions", "kind": "plate", "ref": "bilewater", "spoiler": false },
+  { "id": "plate-the-citadel", "title": "The gilded summit", "category": "regions", "kind": "plate", "ref": "the-citadel", "spoiler": false },
+  { "id": "plate-mount-fay", "title": "Above the clouds on Mount Fay", "category": "regions", "kind": "plate", "ref": "mount-fay", "spoiler": false },
+  { "id": "emblem-needle", "title": "Sigil of the Needle", "category": "emblems", "kind": "emblem", "ref": "needle", "spoiler": false },
+  { "id": "emblem-bell", "title": "Sigil of the Bell", "category": "emblems", "kind": "emblem", "ref": "bell", "spoiler": false },
+  { "id": "emblem-thorn", "title": "Sigil of the Thorn", "category": "emblems", "kind": "emblem", "ref": "thorn", "spoiler": false },
+  { "id": "emblem-spool", "title": "Sigil of the Spool", "category": "emblems", "kind": "emblem", "ref": "spool", "spoiler": false },
+  { "id": "emblem-map", "title": "Sigil of the Wanderer's Map", "category": "emblems", "kind": "emblem", "ref": "map", "spoiler": false },
+  { "id": "emblem-harp", "title": "Sigil of the Chorus", "category": "emblems", "kind": "emblem", "ref": "harp", "spoiler": false },
+  { "id": "study-thread", "title": "Study: one red thread", "category": "studies", "kind": "study", "ref": "thread", "spoiler": false },
+  { "id": "study-cage", "title": "Study: the gilded cage", "category": "studies", "kind": "study", "ref": "cage", "spoiler": false },
+  { "id": "study-motes", "title": "Study: silk motes", "category": "studies", "kind": "study", "ref": "motes", "spoiler": false }
+]

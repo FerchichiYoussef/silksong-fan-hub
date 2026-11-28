@@ -1,0 +1,191 @@
+[
+  {
+    "id": "needle",
+    "name": "The Needle",
+    "category": "needle",
+    "icon": "sword",
+    "summary": "Hornet's signature weapon: a long, light blade for quick slashes, plunging strikes and thrown attacks bound by thread.",
+    "details": ["Upgraded by Pinmaster Plinney.", "Every crest changes how its strikes feel and reach."],
+    "spoiler": false
+  },
+  {
+    "id": "bind",
+    "name": "Bind",
+    "category": "technique",
+    "icon": "heart",
+    "summary": "Hornet binds a full spool of silk to mend her wounds in one burst, rather than healing slowly.",
+    "details": ["Silk is gathered by striking enemies.", "Choosing when to bind, mid-fight or after, is the core risk of every battle."],
+    "spoiler": false
+  },
+  {
+    "id": "needle-clash",
+    "name": "Clash",
+    "category": "technique",
+    "icon": "swords",
+    "summary": "When two blades meet, the strikes rebound. Timing your swing against an enemy's turns their attack into an opening.",
+    "details": ["Especially important against duellists.", "Rewards reading animations over button mashing."],
+    "spoiler": false
+  },
+  {
+    "id": "silkspear",
+    "name": "Silkspear",
+    "category": "silk-skill",
+    "icon": "wind",
+    "summary": "Hornet hurls her needle forward on a line of silk, piercing everything in its path before reeling it back.",
+    "details": ["A reliable ranged strike.", "Costs silk, so it competes with healing."],
+    "spoiler": false
+  },
+  {
+    "id": "thread-storm",
+    "name": "Thread Storm",
+    "category": "silk-skill",
+    "icon": "tornado",
+    "summary": "A whirling flurry of silk threads around Hornet that shreds anything close.",
+    "details": ["Excellent when surrounded.", "Can keep her aloft for a moment mid-air."],
+    "spoiler": false
+  },
+  {
+    "id": "cross-stitch",
+    "name": "Cross Stitch",
+    "category": "silk-skill",
+    "icon": "shield",
+    "summary": "A defensive stance: Hornet catches an incoming blow and answers with a swift counter-stitch.",
+    "details": ["Timing-based: rewards patience.", "Turns an enemy's aggression against it."],
+    "spoiler": false
+  },
+  {
+    "id": "sharpdart",
+    "name": "Sharpdart",
+    "category": "silk-skill",
+    "icon": "move-right",
+    "summary": "Hornet darts forward like a thrown pin, crossing gaps and cutting through foes in one line.",
+    "details": ["Mobility and damage in one.", "Great for closing distance on fleeing enemies."],
+    "spoiler": false
+  },
+  {
+    "id": "rune-rage",
+    "name": "Rune Rage",
+    "category": "silk-skill",
+    "icon": "sparkles",
+    "summary": "Silk runes burst around a target point, raining damage across an area.",
+    "details": ["Strong area damage.", "Found later in the climb."],
+    "spoiler": true
+  },
+  {
+    "id": "straight-pin",
+    "name": "Straight Pin",
+    "category": "tool",
+    "icon": "pin",
+    "summary": "A simple thrown pin. Quick to throw and easy to rely on: the first taste of Hornet's red, attack-focused tools.",
+    "details": ["Red tools are for offence.", "Tools are restocked with shell shards."],
+    "spoiler": false
+  },
+  {
+    "id": "magma-bell",
+    "name": "Magma Bell",
+    "category": "tool",
+    "icon": "bell",
+    "summary": "A defensive charm that shields Hornet from burning heat, invaluable in the Docks and other scorching places.",
+    "details": ["Blue tools protect and support.", "Turns a deadly area into a crossable one."],
+    "spoiler": false
+  },
+  {
+    "id": "compass",
+    "name": "Compass",
+    "category": "tool",
+    "icon": "compass",
+    "summary": "Shows where Hornet stands on the map, a quiet comfort for anyone lost in Pharloom's tangled roads.",
+    "details": ["Yellow tools aid exploration.", "Pairs naturally with Shakra's maps."],
+    "spoiler": false
+  },
+  {
+    "id": "hunter-crest",
+    "name": "Hunter Crest",
+    "category": "crest",
+    "icon": "crosshair",
+    "summary": "Hornet's balanced starting crest: a dependable shape for her needle strikes and tool slots.",
+    "details": ["Crests change attack patterns and tool layouts.", "The baseline every other crest is measured against."],
+    "spoiler": false
+  },
+  {
+    "id": "reaper-crest",
+    "name": "Reaper Crest",
+    "category": "crest",
+    "icon": "moon",
+    "summary": "Wide, sweeping scythe-like arcs that trade speed for reach and pull extra silk from each hit.",
+    "details": ["Big hitboxes, slower swings.", "Favoured by players who like to control space."],
+    "spoiler": false
+  },
+  {
+    "id": "wanderer-crest",
+    "name": "Wanderer Crest",
+    "category": "crest",
+    "icon": "feather",
+    "summary": "Rapid, close-range strikes for a quick, aggressive style.",
+    "details": ["Fast hits, short reach.", "Rewards staying in the enemy's face."],
+    "spoiler": false
+  },
+  {
+    "id": "swift-step",
+    "name": "Swift Step",
+    "category": "ability",
+    "icon": "chevrons-right",
+    "summary": "A quick dash that lets Hornet slip past danger and sprint across the kingdom.",
+    "details": ["One of the first traversal abilities.", "Essential for dodging in combat."],
+    "spoiler": false
+  },
+  {
+    "id": "cling-grip",
+    "name": "Cling Grip",
+    "category": "ability",
+    "icon": "grip",
+    "summary": "Lets Hornet cling to walls and leap between them, opening up vertical paths.",
+    "details": ["Opens up many areas you saw earlier but could not reach.", "Core to Pharloom's vertical design."],
+    "spoiler": false
+  },
+  {
+    "id": "needolin",
+    "name": "Needolin",
+    "category": "ability",
+    "icon": "music",
+    "summary": "Hornet plays her needle like an instrument. Its song stirs the world: it opens ways, draws out voices and reveals what silk and song have hidden.",
+    "details": ["A song ability at the heart of a kingdom of song.", "Try it everywhere: Pharloom answers in surprising ways."],
+    "spoiler": false
+  },
+  {
+    "id": "drifters-cloak",
+    "name": "Drifter's Cloak",
+    "category": "ability",
+    "icon": "cloud",
+    "summary": "A cloak that catches the air, letting Hornet glide gently across long gaps.",
+    "details": ["Slows her fall.", "Turns wide chasms into routes."],
+    "spoiler": false
+  },
+  {
+    "id": "clawline",
+    "name": "Clawline",
+    "category": "ability",
+    "icon": "anchor",
+    "summary": "A harpoon of silk that pulls Hornet to distant anchor points in a heartbeat.",
+    "details": ["Fast, long-range traversal.", "Also useful for pulling into fights."],
+    "spoiler": false
+  },
+  {
+    "id": "faydown-cloak",
+    "name": "Faydown Cloak",
+    "category": "ability",
+    "icon": "chevrons-up",
+    "summary": "A cloak that grants a second leap in mid-air.",
+    "details": ["Found high in the cold places of the kingdom.", "Changes how every room can be crossed."],
+    "spoiler": true
+  },
+  {
+    "id": "silk-soar",
+    "name": "Silk Soar",
+    "category": "ability",
+    "icon": "arrow-up-from-line",
+    "summary": "A burst of silk that launches Hornet straight upward to great heights.",
+    "details": ["One of the last traversal tools.", "Makes the whole kingdom feel smaller."],
+    "spoiler": true
+  }
+]

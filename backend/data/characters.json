@@ -1,0 +1,162 @@
+[
+  {
+    "id": "hornet",
+    "name": "Hornet",
+    "title": "Princess-protector of Hallownest",
+    "role": "protagonist",
+    "region": "Moss Grotto",
+    "emblem": "needle",
+    "spoiler": false,
+    "summary": "A swift, proud warrior taken captive and carried into Pharloom. She fights with needle and thread, and climbs toward the Citadel at the summit to learn who brought her here, and why.",
+    "details": [
+      "Hornet was the guardian of Hallownest's ruins in the first game. Silksong makes her the lead for the first time.",
+      "She binds silk to heal and to fuel her skills, so attacking and surviving draw on the same resource.",
+      "Her journey upward is the spine of the game: every region she crosses brings her closer to the kingdom's gilded peak."
+    ],
+    "tags": ["needle", "silk", "pilgrimage", "citadel"]
+  },
+  {
+    "id": "lace",
+    "name": "Lace",
+    "title": "The Citadel's duelist",
+    "role": "rival",
+    "region": "Deep Docks",
+    "emblem": "thorn",
+    "spoiler": false,
+    "summary": "A blade-quick fencer who crosses Hornet's path more than once. She is mocking, graceful and dangerous, and her loyalty lies with the powers at the top of the kingdom.",
+    "details": [
+      "Lace fights with a needle of her own and favours lunges, feints and sudden counters.",
+      "Each meeting with her is a duel rather than a brawl: patience and reading her stance matter more than raw damage.",
+      "Who she serves, and what she wants with Hornet, is one of the threads the story slowly pulls."
+    ],
+    "tags": ["duel", "fencer", "rival"]
+  },
+  {
+    "id": "shakra",
+    "name": "Shakra",
+    "title": "Wandering cartographer",
+    "role": "merchant",
+    "region": "Across Pharloom",
+    "emblem": "map",
+    "spoiler": false,
+    "summary": "A hardened traveller who charts the kingdom region by region and sells maps and markers to anyone bold enough to wander it.",
+    "details": [
+      "Pharloom has no map of its own. Shakra's charts are how most travellers find their way.",
+      "She moves on as each region is charted, so finding her is part of exploring a new area.",
+      "She is no simple shopkeeper. She carries a weapon, and she knows how to use it."
+    ],
+    "tags": ["maps", "merchant", "explorer"]
+  },
+  {
+    "id": "sherma",
+    "name": "Sherma",
+    "title": "Pilgrim of the bell",
+    "role": "wanderer",
+    "region": "The Marrow",
+    "emblem": "bell",
+    "spoiler": false,
+    "summary": "A small, hopeful pilgrim who rings a little bell along the road, one of many who make the long climb to the Citadel to give thanks.",
+    "details": [
+      "Pilgrims are everywhere in Pharloom, and Sherma shows that faith at its gentlest.",
+      "Hornet keeps meeting the little bell-ringer at different points along the pilgrim roads.",
+      "Small characters like this one give the kingdom its warmth between the battles."
+    ],
+    "tags": ["pilgrim", "bell", "faith"]
+  },
+  {
+    "id": "garmond-and-zaza",
+    "name": "Garmond & Zaza",
+    "title": "Errant knight and companion",
+    "role": "wanderer",
+    "region": "Across Pharloom",
+    "emblem": "horn",
+    "spoiler": false,
+    "summary": "A wandering knight and his small companion, roaming Pharloom in search of honourable battle and sometimes lending their strength in a hard fight.",
+    "details": [
+      "The pair travel together and turn up in unexpected corners of the kingdom.",
+      "They are among the few travellers who will stand beside Hornet rather than against her.",
+      "A classic knight-errant pairing, played with the dry humour Team Cherry's characters are known for."
+    ],
+    "tags": ["knight", "companion", "ally"]
+  },
+  {
+    "id": "pinmaster-plinney",
+    "name": "Pinmaster Plinney",
+    "title": "Needle smith",
+    "role": "artisan",
+    "region": "Bellhart",
+    "emblem": "anvil",
+    "spoiler": false,
+    "summary": "A smith devoted to the craft of the needle. Bring the right materials and rosaries, and he will hone Hornet's weapon to a finer, deadlier point.",
+    "details": [
+      "Needle upgrades raise the damage of every strike, so his workshop is a key stop on the climb.",
+      "Each improvement asks for rarer materials than the last.",
+      "He keeps the needle the centre of Hornet's kit, however many tools she collects."
+    ],
+    "tags": ["smith", "upgrade", "needle"]
+  },
+  {
+    "id": "forge-daughter",
+    "name": "Forge Daughter",
+    "title": "Toolmaker of the Docks",
+    "role": "artisan",
+    "region": "Deep Docks",
+    "emblem": "flame",
+    "spoiler": false,
+    "summary": "A craftswoman working the furnaces of the Deep Docks, who forges new tools for Hornet from the materials she brings back from the wilds.",
+    "details": [
+      "Tools broaden how Hornet fights and explores, and many are made at a forge rather than found.",
+      "The heat and noise of the Docks make it the natural home for a toolmaker.",
+      "Bringing her materials turns exploration into new options in combat."
+    ],
+    "tags": ["forge", "tools", "crafting"]
+  },
+  {
+    "id": "twelfth-architect",
+    "name": "Twelfth Architect",
+    "title": "Builder beneath the Citadel",
+    "role": "artisan",
+    "region": "The Citadel",
+    "emblem": "gate",
+    "spoiler": true,
+    "summary": "One of the minds behind the Citadel's machinery, found in the depths below its gilded halls and tied to the art of crafting tools.",
+    "details": [
+      "The Citadel is as much a machine as a palace, and its architects know its hidden workings.",
+      "Meeting this builder opens a new approach to Hornet's toolkit.",
+      "Marked as a spoiler because the encounter comes well into the climb."
+    ],
+    "tags": ["architect", "machinery", "crest"]
+  },
+  {
+    "id": "pebb",
+    "name": "Pebb",
+    "title": "Merchant of Bone Bottom",
+    "role": "merchant",
+    "region": "Moss Grotto",
+    "emblem": "lantern",
+    "spoiler": false,
+    "summary": "A shopkeeper in the humble village of Bone Bottom, one of the first places Hornet can trade rosaries for supplies.",
+    "details": [
+      "Bone Bottom is an early refuge. It is small, poor and built among old bones.",
+      "Early shops like Pebb's teach the rhythm of the rosary economy: gather, spend and climb.",
+      "A modest stall, but a welcome light after the dark of the grotto."
+    ],
+    "tags": ["shop", "rosaries", "village"]
+  },
+  {
+    "id": "grand-mother-silk",
+    "name": "Grand Mother Silk",
+    "title": "Sovereign of Pharloom",
+    "role": "sovereign",
+    "region": "The Citadel",
+    "emblem": "crown",
+    "spoiler": true,
+    "summary": "The ruler whose will reaches through every thread of the kingdom. The pilgrims climb in her name, and the truth of her reign waits at the very top.",
+    "details": [
+      "Pharloom is a kingdom bound by silk and song, and its sovereign sits at the centre of both.",
+      "Much of the story comes down to understanding what her rule has cost the creatures below.",
+      "Marked as a spoiler: her role is best discovered in the game."
+    ],
+    "tags": ["ruler", "silk", "citadel"]
+  }
+]

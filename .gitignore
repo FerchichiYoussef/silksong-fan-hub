@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+
+# local tooling output (review screenshots, gate runs, browser sessions)
+.taste-skill/
+.playwright-mcp/
+.impeccable/review/
+.claude/settings.local.json
+.impeccable/hook.cache.json

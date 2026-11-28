@@ -1,0 +1,107 @@
+[
+  {
+    "id": "silksong-launches",
+    "title": "Silksong launches on 4 September 2025",
+    "date": "2025-09-04",
+    "category": "release",
+    "sample": false,
+    "summary": "After more than six years of waiting, Hollow Knight: Silksong is out on PC, Nintendo Switch, Switch 2, PlayStation and Xbox.",
+    "body": [
+      "Team Cherry released Hollow Knight: Silksong on 4 September 2025, launching on PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4 and 5, and Xbox One and Series X|S.",
+      "It also launched on Xbox Game Pass, honouring the promise made at the 2022 Xbox showcase.",
+      "The base price was set at $19.99, the same as the original Hollow Knight at launch, which surprised many fans who expected a bigger number for such a large game."
+    ],
+    "source": "Team Cherry announcement, August 2025"
+  },
+  {
+    "id": "release-date-revealed",
+    "title": "Release date revealed: two weeks' notice",
+    "date": "2025-08-21",
+    "category": "announcement",
+    "sample": false,
+    "summary": "Team Cherry announced the release date in a special broadcast, just two weeks before launch.",
+    "body": [
+      "On 21 August 2025, a dedicated Silksong announcement confirmed the game would launch on 4 September 2025.",
+      "The short gap between announcement and release became a talking point of its own, after years of silence that turned the game's absence into a community legend."
+    ],
+    "source": "Silksong release date broadcast, 21 August 2025"
+  },
+  {
+    "id": "delay-2023",
+    "title": "Silksong's 2023 window slips",
+    "date": "2023-05-10",
+    "category": "announcement",
+    "sample": false,
+    "summary": "Team Cherry confirmed the game would miss its planned first-half 2023 release, because development was continuing.",
+    "body": [
+      "In May 2023, Team Cherry confirmed that Silksong would not make its target of the first half of 2023. The game had grown large enough that the team wanted more time to finish it.",
+      "No new date was given then. The long wait that followed shaped the community's playful, patient culture around the game."
+    ],
+    "source": "Team Cherry statement, May 2023"
+  },
+  {
+    "id": "xbox-showcase-2022",
+    "title": "Silksong appears at the 2022 Xbox showcase",
+    "date": "2022-06-12",
+    "category": "event",
+    "sample": false,
+    "summary": "A new trailer at the Xbox & Bethesda Games Showcase confirmed Silksong for Xbox Game Pass on day one.",
+    "body": [
+      "Silksong appeared at the Xbox & Bethesda Games Showcase on 12 June 2022 with fresh footage of Hornet's journey.",
+      "It was confirmed for Xbox and PC Game Pass on launch day."
+    ],
+    "source": "Xbox & Bethesda Games Showcase, 12 June 2022"
+  },
+  {
+    "id": "e3-2019-demo",
+    "title": "First hands-on demo at E3 2019",
+    "date": "2019-06-11",
+    "category": "event",
+    "sample": false,
+    "summary": "Players got their first hands-on time with Hornet in a playable demo at E3 2019.",
+    "body": [
+      "Silksong was playable at E3 2019, giving attendees a first taste of Hornet's faster, more acrobatic style of movement and combat.",
+      "Footage of the demo circulated widely and fuelled years of speculation about Pharloom."
+    ],
+    "source": "E3 2019"
+  },
+  {
+    "id": "silksong-announced",
+    "title": "Silksong is announced",
+    "date": "2019-02-14",
+    "category": "announcement",
+    "sample": false,
+    "summary": "Hollow Knight: Silksong is revealed as a full sequel starring Hornet.",
+    "body": [
+      "On 14 February 2019, Team Cherry revealed Hollow Knight: Silksong with a debut trailer.",
+      "The project began as planned extra content for Hollow Knight starring Hornet. It grew large enough that the studio made it a full sequel."
+    ],
+    "source": "Team Cherry reveal trailer, 14 February 2019"
+  },
+  {
+    "id": "sample-community-lore-night",
+    "title": "Sample article: a community lore night",
+    "date": "2026-11-20",
+    "category": "sample",
+    "sample": true,
+    "summary": "Placeholder article showing how community events would appear here. Replace it with a verified story.",
+    "body": [
+      "This is sample content, not real news. It shows how a community event (a lore discussion, a fan art showcase or a speedrun marathon) would read on this page.",
+      "To replace it, edit backend/data/news.json and set \"sample\" to false once the article is real and sourced."
+    ],
+    "source": "Sample content"
+  },
+  {
+    "id": "sample-patch-notes",
+    "title": "Sample article: patch notes summary",
+    "date": "2026-10-02",
+    "category": "sample",
+    "sample": true,
+    "summary": "Placeholder showing how a patch-notes summary would look. Replace it with the official notes and a link.",
+    "body": [
+      "This is sample content, not real news. A real entry would summarise an official update and link to the source.",
+      "Keep summaries short and link to the official notes rather than copying them."
+    ],
+    "source": "Sample content"
+  }
+]
